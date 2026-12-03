@@ -9,3 +9,8 @@ def inicio(request):
 # Muestra la página Acerca de la aplicación
 def acerca(request):
     return render(request, 'principal/acerca.html')
+
+
+# Muestra la página de contacto de la aplicación
+def contacto(request):
+    return render(request, 'principal/contacto.html')

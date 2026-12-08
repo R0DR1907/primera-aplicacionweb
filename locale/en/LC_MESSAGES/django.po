@@ -1,0 +1,37 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:21-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+#: principal/templates/principal/index.html:8
+msgid "DevCblue | Plataforma Web"
+msgstr "DevCblue | Web Platform"
+
+msgid "Bienvenido a nuestra plataforma web"
+msgstr "Welcome to our web platform"
+
+msgid "Construyendo soluciones digitales"
+msgstr "Building digital solutions"
+
+msgid "DevCblue es nuestro proyecto de desarrollo web, construido con Python, Django y PostgreSQL."
+msgstr "DevCblue is our web development project, built with Python, Django, and PostgreSQL."
+
+msgid "Estamos trabajando para ofrecer una experiencia web funcional, moderna y accesible."
+msgstr "We are working to provide a functional, modern, and accessible web experience."
+
+msgid "© 2026 DevCblue. Todos los derechos reservados."
+msgstr "© 2026 DevCblue. All rights reserved."
